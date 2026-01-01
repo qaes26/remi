@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سنة سعيدة يا ريماس</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Reem+Kufi:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #2c000e, #8b0000, #ff1493);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 15px 40px 0 rgba(255, 20, 147, 0.4);
+        }
+
+        .heart-fall {
+            position: fixed;
+            top: -10%;
+            color: #ff69b4;
+            z-index: 0;
+            user-select: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .title-font {
+            font-family: 'Reem Kufi', sans-serif;
+        }
+
+        .pulse-text {
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); }
+            50% { text-shadow: 0 0 20px rgba(255, 20, 147, 0.8), 0 0 30px rgba(255, 20, 147, 0.6); }
+        }
+
+        /* Typing effect cursor */
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+
+    </style>
+</head>
+<body class="relative">
+
+    <!-- Background Hearts Container -->
+    <div id="hearts-container" class="fixed inset-0 pointer-events-none overflow-hidden"></div>
+
+    <div class="container mx-auto px-4 py-8 relative z-10 flex flex-col items-center justify-center min-h-screen">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-12 animate-fade-in-down">
+            <div class="inline-block p-2 rounded-full border-2 border-pink-400 mb-4 bg-white/10 backdrop-blur-sm">
+                <i class="fas fa-heart text-red-500 text-3xl animate-bounce"></i>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold title-font mb-2 text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-white to-pink-300 pulse-text">
+                إلى ريماس
+            </h1>
+            <p class="text-xl md:text-2xl text-pink-200 mt-2">عام جديد وأنتِ أجمل ما فيه</p>
+        </header>
+
+        <!-- Main Grid Section (The Boxes) -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 w-full max-w-4xl mb-12">
+            
+            <!-- Card 1 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">👑</div>
+                <h3 class="text-2xl font-bold text-white">أميرتي</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">التي تملك قلبي</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">👼</div>
+                <h3 class="text-2xl font-bold text-white">طفلتي</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">المدللة دائماً</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🌹</div>
+                <h3 class="text-2xl font-bold text-white">بنتي</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">وقطعة من روحي</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">👀</div>
+                <h3 class="text-2xl font-bold text-white">عيوني</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">التي أرى بها الحياة</p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🌙</div>
+                <h3 class="text-2xl font-bold text-white">قمري</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">في عتمة ليلي</p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="glass-card rounded-2xl p-6 text-center group cursor-pointer">
+                <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">❤️</div>
+                <h3 class="text-2xl font-bold text-white">حبيبتي</h3>
+                <p class="text-xs text-pink-200 mt-1 opacity-0 group-hover:opacity-100 transition-opacity">ورفيقة دربي</p>
+            </div>
+
+        </div>
+
+        <!-- The Main Message Section -->
+        <div class="w-full max-w-3xl glass-card rounded-3xl p-8 md:p-12 text-center mb-10 relative overflow-hidden border-pink-500/30 border-2">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-pink-500 to-transparent"></div>
+            
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-relaxed title-font">
+                <span class="text-pink-300">"</span>
+                أنا مبسوط إني معك هالسنة
+                <br class="md:hidden">
+                وكل السنين الجاية
+                <span class="text-pink-300">"</span>
+            </h2>
+            
+            <p class="text-lg md:text-xl text-gray-100 leading-loose mb-6">
+                يا أجمل صدفة وأغلى هدية من القدر. وجودك بجانبي يخلي كل سنة أحلى من اللي قبلها. الله يخليلي ياكِ وما يحرمني من ضحكتك ولا من حنيتك.
+            </p>
+
+            <button onclick="showLove()" class="bg-white text-pink-700 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-pink-100 transition transform hover:scale-105 active:scale-95">
+                أحبك يا ريماس <i class="fas fa-heart ml-2 text-red-500"></i>
+            </button>
+        </div>
+
+        <!-- Footer / Year -->
+        <footer class="text-center text-pink-300/60 mt-4 font-mono">
+            <p class="text-sm">Created with love for Rimas • 2026</p>
+        </footer>
+
+    </div>
+
+    <!-- Script for Effects -->
+    <script>
+        // Function to create falling hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart-fall');
+            heart.innerHTML = Math.random() > 0.5 ? '❤' : '✨'; // Hearts and sparkles
+            
+            heart.style.left = Math.random() * 100 + 'vw';
+            
+            const duration = Math.random() * 3 + 4; // Between 4 and 7 seconds
+            heart.style.animationDuration = duration + 's';
+            
+            const size = Math.random() * 20 + 10; // Between 10px and 30px
+            heart.style.fontSize = size + 'px';
+            
+            document.getElementById('hearts-container').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, duration * 1000);
+        }
+
+        // Start the rain
+        setInterval(createHeart, 300);
+
+        // Interactive Button Function
+        function showLove() {
+            // Intense heart shower
+            for(let i = 0; i < 30; i++) {
+                setTimeout(createHeart, i * 50);
+            }
+            
+            // Sweet Alert (Native customized look via JS creates a simple temporary banner)
+            const msg = document.createElement('div');
+            msg.innerHTML = '<h2 class="text-2xl font-bold">الله لا يفرقنا ❤️</h2>';
+            msg.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 glass-card p-8 rounded-2xl z-50 text-center animate-bounce';
+            document.body.appendChild(msg);
+
+            setTimeout(() => {
+                msg.remove();
+            }, 3000);
+        }
+
+        // Reveal animation on scroll (simple version)
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            });
+            // Can be expanded if more sections are added
+        });
+    </script>
+</body>
+</html>
+
